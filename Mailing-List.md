@@ -12,4 +12,6 @@ Subscription
 * The subject and content of the message does not matter.
 
 Messaging
-* From enrolled address, send message to smlfin@maillist.ox.ac.uk
+* If white listed address, send message to smlfin@maillist.ox.ac.uk
+* Response from mail server to confirm, respond with appropriate subject line 
+* Sent to everyone subscribed
