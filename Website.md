@@ -15,7 +15,7 @@
    - Use "Incognito Window" of Google Chrome. Otherwise cached version of website will appear in browser without changes. 
 5. Trouble-Shooting 
    - Use linting in text editor to detect problems with the YAML file data/talks.yml
-   - A common problem is nested quotation marks in abstracts
+   - A common problem is (1) nested quotation marks in abstracts and (2) colons in abstracts
 
 ![instruction_1](https://user-images.githubusercontent.com/46854555/168172575-83a293b6-b082-4afe-9a2b-bfb65e4a1ee9.PNG)
 ![instruction_2](https://user-images.githubusercontent.com/46854555/168172965-d4d51ccc-046d-42af-b83d-c1894b0c8d9b.PNG)
